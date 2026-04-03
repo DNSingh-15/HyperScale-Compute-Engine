@@ -1,0 +1,20 @@
+{
+  "name": "hsce",
+  "version": "1.0.0",
+  "description": "HyperScale Compute Engine using Cluster + Worker Threads",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "D N Singh",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
